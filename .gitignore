@@ -20,3 +20,5 @@
 
 # Maven
 target/
+
+DatabaseManager-good.java
